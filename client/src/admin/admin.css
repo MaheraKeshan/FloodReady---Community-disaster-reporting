@@ -1,0 +1,152 @@
+/*
+ * Tailwind for the admin area only. Preflight is intentionally omitted so the public site
+ * keeps its existing styles; legacy styles sit in a lower-priority layer (see src/index.css).
+ */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: 'Poppins', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+/* Tokens are scoped to .admin-root so they never clash with the public site's --border/--muted. */
+.admin-root {
+  --background: oklch(0.985 0.004 120);
+  --foreground: oklch(0.28 0.04 180);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.28 0.04 180);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.28 0.04 180);
+  --primary: oklch(0.44 0.08 172);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.955 0.01 150);
+  --secondary-foreground: oklch(0.3 0.05 175);
+  --muted: oklch(0.955 0.01 150);
+  --muted-foreground: oklch(0.5 0.03 175);
+  --accent: oklch(0.945 0.02 165);
+  --accent-foreground: oklch(0.3 0.05 175);
+  --destructive: oklch(0.577 0.2 27);
+  --success: oklch(0.52 0.12 160);
+  --warning: oklch(0.7 0.15 70);
+  --warning-foreground: oklch(0.45 0.1 60);
+  --border: oklch(0.91 0.01 150);
+  --input: oklch(0.91 0.01 150);
+  --ring: oklch(0.6 0.1 172);
+  --radius: 0.625rem;
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.28 0.04 180);
+  --sidebar-border: oklch(0.91 0.01 150);
+  --sidebar-accent: oklch(0.945 0.02 165);
+  --sidebar-accent-foreground: oklch(0.3 0.05 175);
+
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+/* Minimal reset (Tailwind preflight is not loaded). In the base layer so utilities can override it. */
+@layer base {
+  .admin-root *,
+  .admin-root *::before,
+  .admin-root *::after {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+  .admin-root :where(h1, h2, h3, h4, p) {
+    margin: 0;
+    font-family: inherit;
+    letter-spacing: normal;
+  }
+  .admin-root :where(button, input) {
+    font: inherit;
+    color: inherit;
+    margin: 0;
+  }
+  .admin-root :where(button) {
+    background: transparent;
+    border: 0 solid;
+    padding: 0;
+    text-align: inherit;
+  }
+  .admin-root :where(button:not(:disabled)) {
+    cursor: pointer;
+  }
+  .admin-root :where(button:disabled) {
+    opacity: 1;
+    cursor: not-allowed;
+  }
+  .admin-root :where(table) {
+    border-collapse: collapse;
+  }
+  .admin-root :where(img) {
+    max-width: 100%;
+    display: block;
+  }
+}
+
+.admin-root.dark {
+  --background: oklch(0.2 0.02 180);
+  --foreground: oklch(0.96 0.01 150);
+  --card: oklch(0.25 0.025 180);
+  --card-foreground: oklch(0.96 0.01 150);
+  --popover: oklch(0.25 0.025 180);
+  --popover-foreground: oklch(0.96 0.01 150);
+  --primary: oklch(0.72 0.12 168);
+  --primary-foreground: oklch(0.2 0.03 180);
+  --secondary: oklch(0.3 0.025 180);
+  --secondary-foreground: oklch(0.96 0.01 150);
+  --muted: oklch(0.3 0.025 180);
+  --muted-foreground: oklch(0.72 0.03 170);
+  --accent: oklch(0.32 0.03 175);
+  --accent-foreground: oklch(0.96 0.01 150);
+  --destructive: oklch(0.7 0.18 22);
+  --success: oklch(0.75 0.14 160);
+  --warning: oklch(0.8 0.14 75);
+  --warning-foreground: oklch(0.85 0.12 80);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.6 0.08 172);
+  --sidebar: oklch(0.23 0.025 180);
+  --sidebar-foreground: oklch(0.96 0.01 150);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-accent: oklch(0.32 0.03 175);
+  --sidebar-accent-foreground: oklch(0.96 0.01 150);
+}
