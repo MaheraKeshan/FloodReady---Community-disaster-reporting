@@ -1,0 +1,879 @@
+html:has(.admin-login-wrap) {
+  background: transparent;
+}
+
+body:has(.admin-login-wrap) {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+}
+
+body:has(.admin-login-wrap)::before {
+  position: fixed;
+  z-index: -1;
+  inset: -12px;
+  background:
+    linear-gradient(130deg, #d6f1f88c, #eaf5e780),
+    url('/images/sri-lanka-fielddesk.svg') center / cover no-repeat;
+  content: '';
+  filter: blur(12px) saturate(120%);
+  pointer-events: none;
+}
+
+.admin-login-wrap {
+  --login-ink: #193b34;
+  --login-muted: #687b72;
+  --login-green: #1b604d;
+  --login-gold: #e9bd73;
+  font-family: 'Poppins', 'Source Sans 3', sans-serif;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(420px, 0.92fr);
+  min-height: 100vh;
+  overflow: hidden;
+  background: #f8f7f1;
+  color: var(--login-ink);
+}
+
+.admin-login-art {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(32px, 5vw, 72px);
+  isolation: isolate;
+  background:
+    linear-gradient(115deg, #123a33f2 4%, #174c40d9 56%, #1b4439e8 100%),
+    url('/images/sri-lanka-fielddesk.svg') center / cover no-repeat,
+    #173f36;
+}
+
+.admin-login-art::before {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid #ffffff17;
+  border-radius: 50%;
+  content: '';
+  pointer-events: none;
+}
+
+.login-orbit {
+  position: absolute;
+  z-index: 0;
+  right: -210px;
+  bottom: -240px;
+  width: min(58vw, 690px);
+  aspect-ratio: 1;
+  border: 1px solid #ffffff12;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 44px #ffffff08,
+    0 0 0 94px #ffffff06;
+}
+
+.login-orbit-dot {
+  position: absolute;
+  z-index: 0;
+  top: 21%;
+  right: 12%;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #e9bd7390;
+  border-radius: 50%;
+  background: #e9bd7322;
+  box-shadow: 0 0 0 10px #e9bd7310;
+}
+
+.admin-login-brand {
+  position: relative;
+  z-index: 1;
+  gap: 13px;
+  color: #fffdf6;
+  font-family: 'Source Sans 3', 'Noto Sans Sinhala', 'Noto Sans Tamil', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.admin-login-brand .brand-mark {
+  width: 43px;
+  height: 43px;
+  border: 1px solid #f7d99b66;
+  border-radius: 15px;
+  color: #173c34;
+  background: linear-gradient(145deg, #f8d694, #eab96d);
+  box-shadow: 0 8px 20px #071d1938;
+}
+
+.admin-login-brand small {
+  margin-top: 3px;
+  color: #b7d2c4;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+}
+
+.admin-login-intro {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 590px);
+  margin: 60px 0;
+}
+
+.admin-login-art .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #d2e8d42b;
+  border-radius: 999px;
+  color: #d3e8d8;
+  background: #d9f0e70c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.admin-login-art h1 {
+  margin: 28px 0 19px;
+  color: #fffdf6;
+  font-family: 'Poppins', 'Source Sans 3', sans-serif;
+  font-size: clamp(42px, 4.4vw, 62px);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.16;
+}
+
+.admin-login-art h1 em {
+  color: #f0cc8a;
+  font-style: normal;
+}
+
+.admin-login-art p {
+  max-width: 430px;
+  margin: 0;
+  color: #d1e1d8;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.login-promise {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: min(100%, 405px);
+  margin-top: 38px;
+  padding: 16px;
+  border: 1px solid #ffffff20;
+  border-radius: 15px;
+  background: #ffffff0b;
+  box-shadow: inset 0 1px #ffffff0b;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.login-promise-icon {
+  display: grid;
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border: 1px solid #e8c67d40;
+  border-radius: 12px;
+  color: #f0cf91;
+  background: #e8c67d16;
+}
+
+.login-promise strong,
+.login-promise small {
+  display: block;
+}
+
+.login-promise strong {
+  color: #f6f7ed;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.login-promise small {
+  margin-top: 3px;
+  color: #bdd2c5;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.login-footer-note {
+  position: relative;
+  z-index: 1;
+  gap: 11px;
+  color: #bfd4c7;
+  font-size: 11px;
+  letter-spacing: 0.015em;
+}
+
+.login-footer-rule {
+  width: 25px;
+  height: 1px;
+  background: #e9bd73;
+}
+
+.admin-login-main {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 56px clamp(28px, 6vw, 88px);
+  background: radial-gradient(ellipse at 82% 10%, #e8efe2 0, transparent 38%), #f8f7f1;
+  animation: login-main-enter 850ms 100ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.login-card {
+  width: min(100%, 425px);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  animation: login-card-enter 800ms 180ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.login-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 27px;
+}
+
+.login-card-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border: 1px solid #dce8dd;
+  border-radius: 12px;
+  color: var(--login-green);
+  background: #edf4ec;
+}
+
+.login-card .eyebrow-small {
+  color: #61796d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.admin-login-wrap .login-card h2 {
+  margin: 0;
+  color: var(--login-ink);
+  font-family: 'Poppins', 'Source Sans 3', sans-serif;
+  font-size: clamp(29px, 2.8vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.3;
+}
+
+.login-card .login-intro-copy {
+  margin: 11px 0 32px;
+  color: var(--login-muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.login-field {
+  display: block;
+  margin: 0 0 20px;
+  color: #314b40;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login-field > span:first-child {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.login-input-wrap {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  border: 1px solid #d8e1d8;
+  border-radius: 12px;
+  color: #82938a;
+  background: #ffffffa8;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 3px 8px #18372e05;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.login-input-wrap:focus-within {
+  border-color: #45806b;
+  background: #ffffffe8;
+  box-shadow: 0 0 0 4px #45806b18;
+}
+
+.login-input-wrap > svg {
+  flex: 0 0 auto;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.login-input-wrap:focus-within > svg {
+  transform: scale(1.06);
+  color: var(--login-green);
+}
+
+.login-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  min-height: 50px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: var(--login-ink);
+  background: transparent;
+  font-size: 15px;
+  font-family: 'Poppins', 'Source Sans 3', sans-serif;
+  font-weight: 400;
+}
+
+.login-input-wrap input::placeholder {
+  color: #9aa79f;
+  font-weight: 400;
+}
+
+.login-input-wrap input:focus-visible {
+  outline: 0;
+}
+
+.login-card .login-error {
+  margin: 1px 0 17px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.login-submit {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+  border: 1px solid #164c3f;
+  border-radius: 12px;
+  color: #fffdf6;
+  background: linear-gradient(110deg, #1a5949, #22705a);
+  box-shadow: 0 9px 20px #1a594926;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.login-submit > svg {
+  transition: transform 0.2s ease;
+}
+
+.login-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: linear-gradient(110deg, #174d40, #1e644f);
+  box-shadow: 0 12px 24px #1a594936;
+}
+
+.login-submit:hover:not(:disabled) > svg {
+  transform: translateX(3px);
+}
+
+.login-submit:focus-visible,
+.login-card .back-link:focus-visible {
+  outline: 3px solid #d6aa5d;
+  outline-offset: 3px;
+}
+
+.login-access-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 17px;
+  color: #78877e;
+  font-size: 12px;
+}
+
+.login-card .back-link {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 7px;
+  margin: 32px auto 0;
+  color: #48665a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.login-card .back-link svg {
+  transition: transform 0.2s ease;
+}
+
+.login-card .back-link:hover {
+  color: var(--login-green);
+}
+
+.login-card .back-link:hover svg {
+  transform: translateX(-3px);
+}
+
+.admin-login-mobile-footer {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .admin-login-wrap {
+    grid-template-columns: minmax(0, 0.92fr) minmax(390px, 1.08fr);
+  }
+
+  .admin-login-art {
+    padding: 34px clamp(25px, 4vw, 48px);
+  }
+
+  .admin-login-main {
+    padding: 44px clamp(28px, 5vw, 58px);
+  }
+
+  .admin-login-art h1 {
+    font-size: clamp(40px, 5vw, 56px);
+  }
+}
+
+@media (max-width: 680px) {
+  .admin-login-wrap {
+    display: block;
+    min-height: 100vh;
+    overflow: auto;
+    background: linear-gradient(130deg, #d6f1f8, #eaf5e7);
+  }
+
+  .admin-login-art {
+    min-height: auto;
+    padding: 23px 24px 26px;
+    background:
+      linear-gradient(120deg, #123a33f3, #174c40e8),
+      url('/images/sri-lanka-fielddesk.svg') center 43% / cover no-repeat,
+      #173f36;
+  }
+
+  .login-orbit {
+    right: -190px;
+    bottom: -310px;
+    width: 380px;
+  }
+
+  .login-orbit-dot,
+  .admin-login-intro .eyebrow,
+  .admin-login-intro p,
+  .login-promise,
+  .login-footer-note {
+    display: none;
+  }
+
+  .admin-login-brand {
+    font-size: 19px;
+  }
+
+  .admin-login-brand .brand-mark {
+    width: 39px;
+    height: 39px;
+  }
+
+  .admin-login-brand small {
+    font-size: 10px;
+  }
+
+  .admin-login-intro {
+    margin: 32px 0 0;
+  }
+
+  .admin-login-art h1 {
+    margin: 0;
+    font-size: clamp(32px, 8vw, 42px);
+    letter-spacing: -0.04em;
+  }
+
+  .admin-login-main {
+    min-height: calc(100vh - 163px);
+    justify-content: flex-start;
+    padding: 34px 24px 24px;
+    background:
+      radial-gradient(ellipse at 10% 5%, #c6eeef 0, transparent 38%),
+      linear-gradient(155deg, #e5f7f4, #f8faed);
+  }
+
+  .login-card {
+    width: min(100%, 440px);
+  }
+
+  .login-card-heading {
+    margin-bottom: 19px;
+  }
+
+  .login-card .login-intro-copy {
+    margin-bottom: 25px;
+  }
+
+  .admin-login-mobile-footer {
+    display: block;
+    margin-top: auto;
+    padding-top: 34px;
+    color: #839087;
+    font-size: 10px;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-input-wrap,
+  .login-input-wrap > svg,
+  .login-submit,
+  .login-card .back-link svg {
+    transition: none;
+  }
+}
+
+.admin-login-wrap {
+  grid-template-columns: minmax(330px, 0.78fr) minmax(0, 1.22fr);
+  grid-template-rows: 42px minmax(0, 1fr);
+  width: min(1440px, calc(100% - 64px));
+  height: min(850px, calc(100vh - 64px));
+  min-height: 620px;
+  margin: 32px auto;
+  border: 8px solid #ffffffa6;
+  border-radius: 23px;
+  isolation: isolate;
+  background: linear-gradient(130deg, #d6f1f8, #eaf5e7);
+  box-shadow:
+    0 28px 80px #173a3824,
+    0 4px 14px #173a3814,
+    inset 0 0 0 1px #ffffffa8;
+}
+
+.login-window-bar {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  grid-column: 1 / -1;
+  grid-row: 1;
+  align-items: center;
+  gap: 7px;
+  padding: 0 15px;
+  border-bottom: 1px solid #ffffff80;
+  background: #ffffffa6;
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  backdrop-filter: blur(16px) saturate(130%);
+}
+
+.login-window-bar > span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e78675;
+}
+
+.login-window-bar > span:nth-child(2) {
+  background: #e7bd60;
+}
+
+.login-window-bar > span:nth-child(3) {
+  background: #7bbb82;
+}
+
+.login-window-bar small {
+  position: absolute;
+  left: 50%;
+  overflow: hidden;
+  max-width: calc(100% - 120px);
+  color: #78847e;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.admin-login-main {
+  grid-column: 1;
+  grid-row: 2;
+  align-items: stretch;
+  overflow-y: auto;
+  padding: clamp(24px, 4vw, 48px) clamp(22px, 3.2vw, 44px);
+  background:
+    radial-gradient(ellipse at 10% 5%, #c6eeef 0, transparent 38%),
+    linear-gradient(155deg, #e5f7f4, #f8faed);
+  animation: none;
+}
+
+.admin-login-main .login-card {
+  width: min(100%, 410px);
+  align-self: center;
+  margin: auto;
+  animation: none;
+}
+
+.admin-login-main .admin-login-brand {
+  margin-bottom: clamp(28px, 5vh, 48px);
+  color: var(--login-ink);
+}
+
+.admin-login-main .admin-login-brand small {
+  color: #6b8377;
+}
+
+.admin-login-main .login-card .eyebrow-small {
+  color: #61796d;
+  font-family: 'Source Sans 3', 'Noto Sans Sinhala', 'Noto Sans Tamil', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.admin-login-main .login-card-heading {
+  margin-bottom: 17px;
+}
+
+.admin-login-main .login-card .login-intro-copy {
+  margin: 8px 0 23px;
+}
+
+.admin-login-art {
+  grid-column: 2;
+  grid-row: 2;
+  min-height: 0;
+  justify-content: flex-end;
+  padding: clamp(28px, 5vw, 64px);
+  background:
+    linear-gradient(180deg, #143c3822 0%, #12342d12 34%, #102e2be8 100%),
+    url('/images/sri-lanka-fielddesk.svg') center / cover no-repeat,
+    #173f36;
+}
+
+.login-orbit {
+  right: -160px;
+  bottom: -250px;
+  width: min(55vw, 620px);
+}
+
+.login-orbit-dot {
+  top: 15%;
+}
+
+.admin-login-intro {
+  width: min(100%, 670px);
+  margin: 0;
+}
+
+.admin-login-art .eyebrow {
+  color: #eaf5ed;
+}
+
+.admin-login-art h1 {
+  margin: 19px 0 13px;
+  font-size: clamp(36px, 4.1vw, 56px);
+  letter-spacing: -0.055em;
+}
+
+.admin-login-art p {
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.login-promise {
+  width: min(100%, 460px);
+  margin-top: 24px;
+  padding: 13px 15px;
+}
+
+.login-promise strong {
+  font-size: 13px;
+}
+
+.login-promise small {
+  font-size: 12px;
+}
+
+.login-footer-note {
+  margin-top: 28px;
+}
+
+.login-submit {
+  min-height: 50px;
+  margin-top: 5px;
+  border-color: #e79535;
+  background: linear-gradient(110deg, #f0a83f, #f27b35);
+  box-shadow: 0 8px 18px #d782342b;
+}
+
+.login-submit:hover:not(:disabled) {
+  background: linear-gradient(110deg, #e8952e, #e9682d);
+  box-shadow: 0 11px 22px #d782343d;
+}
+
+@media (max-width: 900px) and (min-width: 681px) {
+  .admin-login-wrap {
+    grid-template-columns: minmax(300px, 0.92fr) minmax(0, 1.08fr);
+  }
+
+  .admin-login-main {
+    padding: 30px 24px;
+  }
+
+  .admin-login-art {
+    padding: 28px 30px;
+  }
+
+  .admin-login-art h1 {
+    font-size: clamp(36px, 4.5vw, 50px);
+  }
+}
+
+@media (max-width: 680px) {
+  .admin-login-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 38px auto minmax(0, 1fr);
+    width: calc(100% - 24px);
+    height: auto;
+    min-height: calc(100vh - 24px);
+    margin: 12px auto;
+    border-width: 5px;
+    border-radius: 18px;
+    overflow: auto;
+  }
+
+  .login-window-bar {
+    grid-column: 1;
+    grid-row: 1;
+    padding-inline: 10px;
+  }
+
+  .login-window-bar small {
+    font-size: 10px;
+  }
+
+  .admin-login-art {
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 280px;
+    padding: 25px 22px 23px;
+    background:
+      linear-gradient(180deg, #143c3830, #12342d12 28%, #102e2be8 100%),
+      url('/images/sri-lanka-fielddesk.svg') center 45% / cover no-repeat,
+      #173f36;
+  }
+
+  .login-orbit {
+    right: -120px;
+    bottom: -240px;
+    width: 350px;
+  }
+
+  .login-orbit-dot,
+  .login-footer-note {
+    display: none;
+  }
+
+  .admin-login-intro .eyebrow,
+  .admin-login-intro p {
+    display: inline-flex;
+  }
+
+  .admin-login-intro p {
+    display: block;
+    font-size: 13px;
+  }
+
+  .admin-login-art .eyebrow {
+    padding: 6px 9px;
+    font-size: 9px;
+  }
+
+  .admin-login-art h1 {
+    margin: 12px 0 8px;
+    font-size: clamp(31px, 8vw, 40px);
+    letter-spacing: -0.04em;
+  }
+
+  .login-promise {
+    margin-top: 14px;
+    padding: 10px 12px;
+  }
+
+  .admin-login-main {
+    grid-column: 1;
+    grid-row: 3;
+    min-height: 440px;
+    justify-content: center;
+    padding: 29px 22px 24px;
+  }
+
+  .admin-login-main .admin-login-brand {
+    margin-bottom: 25px;
+    font-size: 18px;
+  }
+
+  .admin-login-main .admin-login-brand .brand-mark {
+    width: 39px;
+    height: 39px;
+  }
+
+  .admin-login-main .login-card-heading {
+    margin-bottom: 16px;
+  }
+
+  .admin-login-main .login-card .login-intro-copy {
+    margin-bottom: 20px;
+  }
+
+  .admin-login-mobile-footer {
+    display: none;
+  }
+}
+
+@media (max-height: 720px) and (min-width: 681px) {
+  .admin-login-wrap {
+    height: calc(100vh - 32px);
+    min-height: 560px;
+    margin-block: 16px;
+  }
+
+  .admin-login-main {
+    padding-block: 20px;
+  }
+
+  .admin-login-main .admin-login-brand {
+    margin-bottom: 18px;
+  }
+
+  .admin-login-art {
+    padding-block: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-login-main,
+  .login-card {
+    animation: none;
+  }
+}

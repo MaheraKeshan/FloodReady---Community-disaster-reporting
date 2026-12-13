@@ -1,0 +1,771 @@
+.admin-fielddesk {
+  --desk-ink: #193d35;
+  --desk-muted: #68776e;
+  --desk-paper: #f8f2e6;
+  --desk-line: #e9ddc9;
+  font-family: 'Poppins', 'Noto Sans Sinhala', 'Noto Sans Tamil', sans-serif;
+  min-height: 100vh;
+  grid-template-columns: 258px minmax(0, 1fr);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(110deg, #fff8ead1, #eef9e7a8 54%, #fff1e4c2),
+    url('/images/sri-lanka-fielddesk.svg') center / cover fixed,
+    var(--desk-paper);
+  color: var(--desk-ink);
+}
+
+.admin-fielddesk .admin-sidebar {
+  background:
+    linear-gradient(165deg, #19463be8 0%, #173b36e8 100%),
+    url('/images/sri-lanka-fielddesk.svg') left center / auto 100% fixed;
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  backdrop-filter: blur(24px) saturate(145%);
+}
+
+.admin-fielddesk .admin-sidebar {
+  z-index: 1;
+  padding: 30px 17px 20px;
+  background:
+    radial-gradient(ellipse at 0% 100%, #397c62 0, transparent 48%),
+    radial-gradient(ellipse at 100% 0%, #694b65 0, transparent 42%),
+    linear-gradient(165deg, #19463b 0%, #173b36 100%);
+  box-shadow: 12px 0 36px #1b38220c;
+}
+
+.admin-fielddesk .admin-brand {
+  gap: 12px;
+  padding: 0 8px 44px;
+  font-size: 18px;
+  letter-spacing: -0.04em;
+}
+
+.admin-fielddesk .admin-brand .brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 13px;
+  color: #173e35;
+  background: #ffc76e;
+}
+
+.admin-fielddesk .admin-brand small {
+  margin-top: 5px;
+  color: #a9c2b2;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+}
+
+.admin-fielddesk .admin-nav-label {
+  padding: 0 12px 11px;
+  color: #8fac9c;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+}
+
+.admin-fielddesk .admin-nav-item {
+  min-height: 49px;
+  margin-bottom: 7px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #d0dfd4;
+  font-size: 13px;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.admin-fielddesk .admin-nav-item:hover {
+  border-color: #ffffff1c;
+  background: #ffffff0c;
+}
+
+.admin-fielddesk .admin-nav-item.active {
+  border-color: #ffd08370;
+  color: #fff7e8;
+  background: linear-gradient(100deg, #f3ad5360, #d36d5930);
+  box-shadow:
+    inset 3px 0 #ffd477,
+    0 7px 16px #0c231a20;
+}
+
+.admin-fielddesk .admin-nav-item > span:not(.nav-external) {
+  min-width: 25px;
+  height: 25px;
+  margin-left: auto;
+  border-radius: 9px;
+  color: #173e35;
+  background: #ffc76e;
+  font-size: 11px;
+}
+
+.admin-fielddesk .admin-nav-item .nav-external {
+  margin-left: auto;
+  color: #96b2a1;
+}
+
+.sidebar-brief {
+  display: flex;
+  gap: 11px;
+  margin: auto 3px 24px;
+  padding: 15px 13px;
+  border: 1px solid #ffffff18;
+  border-radius: 14px;
+  background: #ffffff09;
+}
+
+.sidebar-brief-icon {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 10px;
+  color: #ffd080;
+  background: #ffd08019;
+}
+
+.sidebar-brief strong,
+.sidebar-brief small {
+  display: block;
+}
+
+.sidebar-brief strong {
+  margin: 1px 0 5px;
+  color: #f7f5e9;
+  font-size: 12px;
+}
+
+.sidebar-brief small {
+  color: #b1c5b7;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.admin-fielddesk .admin-user {
+  gap: 10px;
+  margin-top: 0;
+  padding: 18px 3px 2px;
+  border-color: #ffffff21;
+}
+
+.admin-fielddesk .admin-avatar {
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #ffffff3a;
+  color: #fff4dc;
+  background: #ffffff18;
+}
+
+.admin-user-copy {
+  min-width: 0;
+}
+
+.admin-fielddesk .admin-user strong {
+  overflow: hidden;
+  color: #edf5ed;
+  font-size: 11px;
+  text-overflow: ellipsis;
+}
+
+.admin-fielddesk .admin-user small {
+  color: #a9c2b2;
+  font-size: 10px;
+}
+
+.admin-fielddesk .admin-user button {
+  margin-left: auto;
+  color: #c6d6ca;
+}
+
+.admin-fielddesk .admin-content {
+  width: min(100%, 1660px);
+  margin: 0 auto;
+  padding: 43px clamp(24px, 4.1vw, 66px) 30px;
+  position: relative;
+  z-index: 0;
+  background: transparent;
+}
+
+.admin-fielddesk .admin-content > * {
+  position: relative;
+  z-index: 1;
+}
+
+.admin-fielddesk .admin-topbar {
+  align-items: flex-end;
+  margin-bottom: 26px;
+}
+
+.admin-heading-copy .admin-kicker,
+.admin-live-dot {
+  display: inline-flex;
+  align-items: center;
+}
+
+.admin-heading-copy .admin-kicker {
+  gap: 9px;
+  color: #53685d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.admin-kicker > span:not(.admin-live-dot) {
+  color: #a39b89;
+}
+
+.admin-live-dot,
+.queue-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #28a978;
+  box-shadow: 0 0 0 4px #28a9781c;
+}
+
+.admin-fielddesk .admin-topbar h1 {
+  margin: 12px 0 8px;
+  color: #183c34;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(38px, 4.5vw, 60px);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+
+.admin-fielddesk .admin-topbar h1 em {
+  color: #df704f;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.admin-fielddesk .admin-topbar p {
+  margin: 0;
+  color: var(--desk-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 3px;
+}
+
+.admin-shift-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #527064;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.admin-shift-label svg {
+  color: #21845e;
+}
+
+.admin-fielddesk .admin-refresh {
+  min-height: 42px;
+  border: 1px solid #d5cebd;
+  border-radius: 12px;
+  color: #24483d;
+  background: #fffdf7;
+  box-shadow: 0 3px 10px #3f38220a;
+}
+
+.admin-signal-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  position: relative;
+  min-height: 92px;
+  margin-bottom: 18px;
+  padding: 18px 24px;
+  overflow: hidden;
+  border: 1px solid #ed9b69;
+  border-radius: 21px;
+  color: #42372e;
+  background: linear-gradient(105deg, #ffd17be0 0%, #ffe2a5d9 46%, #ffbba0d9 100%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+  box-shadow:
+    0 10px 24px #c2764930,
+    inset 0 1px #fff8db;
+}
+
+.admin-signal-strip::after {
+  position: absolute;
+  top: -39px;
+  right: 24%;
+  width: 130px;
+  height: 130px;
+  border: 1px solid #fff9e16e;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 15px #fff7db24,
+    0 0 0 31px #fff7db1b;
+  content: '';
+}
+
+.admin-signal-strip > div {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 5px;
+}
+
+.signal-index {
+  color: #795536;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.admin-signal-strip strong {
+  color: #3e362e;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.signal-note {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid #fff7dfad;
+  border-radius: 999px;
+  color: #654e3d;
+  background: #fff8e8a3;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.signal-note svg {
+  color: #cb664c;
+}
+
+.admin-fielddesk .admin-stats {
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.admin-fielddesk .admin-stat {
+  min-height: 148px;
+  gap: 14px;
+  padding: 17px 18px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 20px;
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  backdrop-filter: blur(22px) saturate(145%);
+  box-shadow:
+    0 8px 20px #51452b12,
+    inset 0 1px #ffffffa6;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.admin-fielddesk .admin-stat:hover {
+  transform: translateY(-3px) rotate(-0.35deg);
+  box-shadow:
+    0 13px 24px #51452b1a,
+    inset 0 1px #ffffffa6;
+}
+
+.admin-fielddesk .admin-stat::after {
+  position: absolute;
+  right: -22px;
+  bottom: -50px;
+  width: 126px;
+  height: 126px;
+  border: 1px solid #ffffff63;
+  border-radius: 50%;
+  content: '';
+}
+
+.admin-fielddesk .admin-stat-index {
+  color: #ffffffcf;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.admin-stat-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.admin-stat-bottom > div {
+  display: grid;
+  gap: 3px;
+}
+
+.admin-fielddesk .admin-stat-bottom > div > span {
+  color: #ffffffed;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.admin-fielddesk .admin-stat-bottom strong {
+  color: #fffdf7;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+
+.admin-fielddesk .admin-stat-bottom i {
+  z-index: 1;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  color: #fffdf7;
+  background: #ffffff35;
+}
+
+.admin-fielddesk .admin-stat-priority {
+  background: linear-gradient(145deg, #ed795bdc, #d95555d9);
+}
+
+.admin-fielddesk .admin-stat-priority .admin-stat-bottom i {
+  color: #fff8e7;
+  background: #ffffff35;
+}
+
+.admin-fielddesk .admin-stat-verified {
+  background: linear-gradient(145deg, #38a883dc, #168268d9);
+}
+
+.admin-fielddesk .admin-stat-verified .admin-stat-bottom i {
+  color: #f4ffec;
+  background: #ffffff35;
+}
+
+.admin-fielddesk .admin-stat-outdated {
+  background: linear-gradient(145deg, #f5d26be8, #e9a549e3);
+}
+
+.admin-fielddesk .admin-stat-outdated .admin-stat-index,
+.admin-fielddesk .admin-stat-outdated .admin-stat-bottom > div > span,
+.admin-fielddesk .admin-stat-outdated .admin-stat-bottom strong {
+  color: #503d22;
+}
+
+.admin-fielddesk .admin-stat-outdated .admin-stat-bottom i {
+  color: #654719;
+  background: #fff2c45c;
+}
+
+.admin-fielddesk .admin-stat-relief {
+  background: linear-gradient(145deg, #8498dce0, #6b77c0dc);
+}
+
+.admin-fielddesk .admin-stat-relief .admin-stat-bottom i {
+  color: #f8f8ff;
+  background: #ffffff35;
+}
+
+.admin-fielddesk .admin-panel {
+  overflow: hidden;
+  border: 1px solid #eadcc7;
+  border-radius: 22px;
+  background: #fffcf2cc;
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  backdrop-filter: blur(24px) saturate(140%);
+  box-shadow: 0 13px 33px #765b3d13;
+}
+
+.admin-fielddesk .panel-heading {
+  min-height: 105px;
+  padding: 21px 24px 18px;
+  border-bottom: 1px solid #f0e5d4;
+  background: linear-gradient(100deg, #fff8ebc7, #fffdf8a6 68%);
+}
+
+.queue-overline {
+  display: block;
+  margin-bottom: 6px;
+  color: #ce7250;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.admin-fielddesk .panel-heading h2 {
+  margin: 0 0 5px;
+  color: #1b4036;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 25px;
+  letter-spacing: -0.04em;
+}
+
+.admin-fielddesk .panel-heading p {
+  margin: 0;
+  color: #68766d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.admin-fielddesk .subtle-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid #f2d0bb;
+  border-radius: 999px;
+  color: #85513d;
+  background: #fff1e5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.queue-live-dot {
+  width: 7px;
+  height: 7px;
+}
+
+.admin-fielddesk .admin-table {
+  min-width: 900px;
+}
+
+.admin-fielddesk .admin-table th {
+  padding: 13px 15px;
+  color: #866950;
+  background: #f8eedcbf;
+  font-size: 10px;
+  letter-spacing: 0.07em;
+}
+
+.admin-fielddesk .admin-table td {
+  padding: 16px 15px;
+  border-color: #f1e9dc;
+  color: #344d40;
+  font-size: 13px;
+}
+
+.admin-fielddesk .admin-table tbody tr {
+  transition: background 0.16s ease;
+}
+
+.admin-fielddesk .admin-table tbody tr:hover {
+  background: #fff4e3b8;
+}
+
+.admin-fielddesk .admin-table td strong {
+  color: #1c3b32;
+  font-size: 14px;
+}
+
+.admin-fielddesk .admin-table td small {
+  color: #778178;
+  font-size: 12px;
+}
+
+.admin-fielddesk .table-actions {
+  gap: 6px;
+}
+
+.admin-fielddesk .action-button {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid #e8dac5;
+  border-radius: 999px;
+  color: #655749;
+  background: #fffaf1;
+  font-size: 11px;
+}
+
+.admin-fielddesk .action-button:hover {
+  border-color: #e7a47e;
+  background: #ffede1;
+}
+
+.admin-fielddesk .action-button.action-verify {
+  border-color: #1c674c;
+  color: #fff;
+  background: #1c674c;
+}
+
+.admin-fielddesk .action-button.action-reject {
+  color: #a13e36;
+}
+
+.admin-fielddesk .admin-audit-note {
+  padding: 16px 4px;
+  color: #617066;
+  font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+  .admin-fielddesk {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .admin-fielddesk .admin-content {
+    padding: 34px 24px 24px;
+  }
+
+  .admin-shift-label {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .admin-fielddesk {
+    display: block;
+  }
+
+  .admin-fielddesk .admin-sidebar {
+    display: block;
+    background:
+      linear-gradient(165deg, #19463bf2 0%, #173b36f2 100%),
+      url('/images/sri-lanka-fielddesk.svg') center / cover;
+    position: relative;
+    top: auto;
+    height: auto;
+    padding: 16px 16px 13px;
+  }
+
+  .admin-fielddesk .admin-brand {
+    padding: 0 2px 16px;
+  }
+
+  .admin-fielddesk .admin-nav-label,
+  .admin-fielddesk .sidebar-brief {
+    display: none;
+  }
+
+  .admin-fielddesk .admin-nav-item {
+    display: inline-flex;
+    width: auto;
+    min-height: 40px;
+    margin: 0 5px 0 0;
+    padding: 0 10px;
+  }
+
+  .admin-fielddesk .admin-user {
+    position: absolute;
+    top: 15px;
+    right: 14px;
+    max-width: 42%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .admin-fielddesk .admin-user-copy {
+    display: none;
+  }
+
+  .admin-fielddesk .admin-content {
+    padding: 26px 16px 22px;
+  }
+
+  .admin-fielddesk .admin-topbar {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .admin-fielddesk .admin-topbar h1 {
+    font-size: clamp(33px, 9vw, 44px);
+  }
+
+  .admin-fielddesk .admin-topbar p {
+    max-width: 34ch;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .admin-header-actions {
+    flex: 0 0 auto;
+  }
+
+  .admin-fielddesk .admin-refresh {
+    width: 42px;
+    min-width: 42px;
+    padding: 0;
+    overflow: hidden;
+    font-size: 0;
+  }
+
+  .admin-fielddesk .admin-refresh svg {
+    flex: 0 0 16px;
+  }
+
+  .admin-signal-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    padding: 15px 17px;
+  }
+
+  .signal-note {
+    font-size: 11px;
+  }
+
+  .admin-fielddesk .admin-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .admin-fielddesk .admin-stat {
+    min-height: 112px;
+    padding: 13px;
+  }
+
+  .admin-fielddesk .admin-stat-bottom strong {
+    font-size: 36px;
+  }
+
+  .admin-fielddesk .panel-heading {
+    align-items: flex-start;
+    padding: 18px 16px;
+  }
+
+  .admin-fielddesk .panel-heading h2 {
+    font-size: 21px;
+  }
+
+  .admin-fielddesk .panel-heading p {
+    max-width: 36ch;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 420px) {
+  .admin-fielddesk .admin-nav-item {
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .admin-fielddesk .admin-nav-item > span:not(.nav-external) {
+    min-width: 22px;
+    height: 22px;
+    font-size: 10px;
+  }
+
+  .admin-fielddesk .subtle-count {
+    gap: 7px;
+    padding: 8px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+}

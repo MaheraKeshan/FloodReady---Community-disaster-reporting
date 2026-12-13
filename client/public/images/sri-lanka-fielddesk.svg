@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8D6AB"/>
+      <stop offset=".48" stop-color="#F7E7CA"/>
+      <stop offset="1" stop-color="#CDE8D3"/>
+    </linearGradient>
+    <linearGradient id="distant-hill" x1="800" y1="350" x2="800" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DB7A0"/>
+      <stop offset="1" stop-color="#548E78"/>
+    </linearGradient>
+    <linearGradient id="near-hill" x1="800" y1="480" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F9676"/>
+      <stop offset="1" stop-color="#286B60"/>
+    </linearGradient>
+    <linearGradient id="water" x1="800" y1="650" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78BDB0"/>
+      <stop offset="1" stop-color="#4F9B9A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 230 -230 0 1260 170)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7CF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#FFE2A4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#sun)" d="M1030-60h460v460h-460z"/>
+  <circle cx="1260" cy="170" r="75" fill="#FFF2C3" fill-opacity=".82"/>
+  <g fill="#FFF" fill-opacity=".56">
+    <path d="M168 206c4-30 30-53 61-53 12-34 44-58 82-58 47 0 85 36 89 81 31 4 55 30 55 62H168v-32Z"/>
+    <path d="M820 116c3-19 20-34 40-34 9-23 31-39 58-39 31 0 57 24 60 54 21 3 37 20 37 41H820v-22Z"/>
+  </g>
+  <path fill="url(#distant-hill)" fill-opacity=".68" d="M0 568c166-40 270-154 430-174 170-22 252 86 408 66 142-18 244-143 386-130 142 14 210 100 376 81v589H0V568Z"/>
+  <path fill="#B7D3B0" fill-opacity=".62" d="M0 675c175-122 316-165 477-127 101 24 156 85 262 79 138-8 209-126 340-132 183-8 302 123 521 87v418H0V675Z"/>
+  <path fill="url(#near-hill)" d="M0 745c127-44 229-156 355-158 114-2 182 84 285 86 139 2 236-119 374-116 123 3 190 87 306 82 91-4 167-65 280-79v440H0V745Z"/>
+  <path fill="url(#water)" d="M0 833c177 35 294 15 442-23 134-34 248-51 381-14 147 40 270 73 430 34 136-33 231-85 347-69v239H0V833Z"/>
+  <g stroke="#E4F3D7" stroke-opacity=".34" stroke-width="3">
+    <path d="M130 878c116 14 214 8 320-12"/>
+    <path d="M640 867c114-10 204 4 302 31"/>
+    <path d="M1134 869c99-9 185-31 272-67"/>
+    <path d="M202 926c74 7 145 3 215-9"/>
+    <path d="M776 919c97 2 174 20 260 39"/>
+  </g>
+  <g fill="#245E50" fill-opacity=".78">
+    <path d="M129 704h15v129h-15z"/>
+    <path d="M136 711c-50-3-82-29-94-68 42 2 76 22 94 68Z"/>
+    <path d="M136 699c9-43 37-70 79-80-6 40-34 68-79 80Z"/>
+    <path d="M136 688c-33-39-38-79-18-119 29 31 36 70 18 119Z"/>
+    <path d="M132 675c-4-48 16-83 55-105 9 42-11 79-55 105Z"/>
+    <path d="M1454 722h13v109h-13z"/>
+    <path d="M1460 731c-39-4-65-24-75-57 34 2 61 19 75 57Z"/>
+    <path d="M1460 720c7-35 31-57 65-65-5 33-28 55-65 65Z"/>
+    <path d="M1460 712c-26-31-30-63-14-95 23 25 28 56 14 95Z"/>
+  </g>
+  <g fill="#F9F2DD" fill-opacity=".78">
+    <path d="m1001 735 44-34 44 34v45h-88v-45Z"/>
+    <path d="M991 738h108l-54-42-54 42Z"/>
+    <path d="M1038 748h14v32h-14z"/>
+    <path d="m1130 758 33-25 33 25v35h-66v-35Z"/>
+    <path d="M1122 760h82l-41-32-41 32Z"/>
+    <path d="M1159 768h11v25h-11z"/>
+  </g>
+</svg>

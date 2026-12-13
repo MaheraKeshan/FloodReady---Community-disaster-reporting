@@ -1,0 +1,103 @@
+.public-site {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  background: #f5f3e8;
+}
+
+.public-site::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(115deg, #fffaf0d9 0%, #f7f8ebba 48%, #f5eee0ce 100%),
+    url('/images/sri-lanka-fielddesk.svg') center / cover no-repeat;
+  content: '';
+  pointer-events: none;
+}
+
+.public-site .site-header {
+  position: relative;
+  z-index: 5;
+  border-color: #315e4b24;
+  background: #fffcf1a8;
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  backdrop-filter: blur(22px) saturate(145%);
+}
+
+.public-site .hero-aside,
+.public-site .reports-column,
+.public-site .incident-card,
+.public-site .form-card,
+.public-site .side-note,
+.public-site .relief-card,
+.public-site .success-panel {
+  border-color: #436a5125;
+  background: #fffdf1b8;
+  box-shadow:
+    0 12px 32px #42624913,
+    inset 0 1px #ffffffc9;
+  -webkit-backdrop-filter: blur(21px) saturate(138%);
+  backdrop-filter: blur(21px) saturate(138%);
+}
+
+.public-site .reports-column {
+  background: #f8f5eac7;
+}
+
+.public-site .incident-card {
+  background: #fffdf3c9;
+}
+
+.public-site .incident-card:hover,
+.public-site .relief-card:hover {
+  border-color: #5d98704f;
+  box-shadow:
+    0 15px 34px #4262491c,
+    inset 0 1px #ffffffdb;
+}
+
+.public-site .form-card {
+  background: #fffdf2d9;
+}
+
+.public-site .form-card .field input,
+.public-site .form-card .field select,
+.public-site .form-card .field textarea,
+.public-site .search-box {
+  border-color: #52725830;
+  background: #fffef9ed;
+}
+
+.public-site .side-note,
+.public-site .success-panel {
+  background: #fffdf2c7;
+}
+
+.public-site .site-footer {
+  border-color: #315e4b2e;
+  color: #445e50;
+}
+
+.public-site .demo-banner {
+  position: relative;
+  z-index: 5;
+  background: #ffe5b9e8;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+@media (max-width: 760px) {
+  .public-site::before {
+    background:
+      linear-gradient(115deg, #fffaf0e8 0%, #f7f8ebd9 48%, #f5eee0e0 100%),
+      url('/images/sri-lanka-fielddesk.svg') center / cover no-repeat;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .public-site .incident-card,
+  .public-site .relief-card {
+    transition: none;
+  }
+}

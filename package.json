@@ -1,0 +1,27 @@
+{
+  "name": "floodready-mern",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c green,cyan \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "seed": "npm run seed --workspace server",
+    "test": "npm run test --workspace server && npm run test --workspace client",
+    "format": "prettier --write \"client/src/**/*.{ts,tsx,css}\" \"server/src/**/*.js\" \"server/scripts/**/*.js\" \"docs/**/*.md\" README.md \"*.json\" \"client/*.json\" \"server/*.json\"",
+    "format:check": "prettier --check \"client/src/**/*.{ts,tsx,css}\" \"server/src/**/*.js\" \"server/scripts/**/*.js\" \"docs/**/*.md\" README.md \"*.json\" \"client/*.json\" \"server/*.json\"",
+    "check": "npm run format:check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "prettier": "^3.6.2"
+  },
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10.0.0"
+  }
+}
